@@ -99,7 +99,7 @@ def experiment(offline=False):
     flow.update(test_events_by_12=int((test_y["event"] & (test_y["time"] <= HORIZON)).sum()),
                 test_censored_by_12=int((~test_y["event"] & (test_y["time"] <= HORIZON)).sum()),
                 test_observed_past_12=int((test_y["time"] > HORIZON).sum()))
-    (OUT / "cohort.json").write_text(json.dumps(flow, indent=2) + "\n", encoding="utf-8")
+    (OUT / "cohort.json").write_text(json.dumps(flow, indent=2) + "\n", encoding="utf-8", newline="\n")
     missing = pd.DataFrame({"feature": x.columns, "training_missing": x.iloc[fit].isna().sum().to_numpy(),
                             "test_missing": x.iloc[test].isna().sum().to_numpy()})
     write("missingness", missing)
