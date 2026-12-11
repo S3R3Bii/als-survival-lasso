@@ -1,0 +1,5 @@
+model,brier_score
+Clinical reference,0.1378790072
+Clinical LASSO,0.1348688901
+Clinical + serum LASSO,0.1285456672
+Training Kaplan-Meier,0.1231665582

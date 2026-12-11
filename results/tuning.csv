@@ -1,0 +1,31 @@
+model,penalty,mean_fold_c,chosen
+Clinical LASSO,0.32,0.5,False
+Clinical LASSO,0.22627417,0.5,False
+Clinical LASSO,0.16,0.5089005236,False
+Clinical LASSO,0.113137085,0.6065048673,False
+Clinical LASSO,0.08,0.6327651646,False
+Clinical LASSO,0.05656854249,0.654125994,False
+Clinical LASSO,0.04,0.6594548599,False
+Clinical LASSO,0.02828427125,0.664690462,False
+Clinical LASSO,0.02,0.6667847028,False
+Clinical LASSO,0.01414213562,0.6698183278,False
+Clinical LASSO,0.01,0.6686555371,False
+Clinical LASSO,0.007071067812,0.6708547623,False
+Clinical LASSO,0.005,0.6720817562,False
+Clinical LASSO,0.003535533906,0.6741870777,False
+Clinical LASSO,0.0025,0.6762923991,True
+Clinical + serum LASSO,0.32,0.5,False
+Clinical + serum LASSO,0.22627417,0.5,False
+Clinical + serum LASSO,0.16,0.6551823151,False
+Clinical + serum LASSO,0.113137085,0.6632010853,False
+Clinical + serum LASSO,0.08,0.6884967929,False
+Clinical + serum LASSO,0.05656854249,0.7147729729,False
+Clinical + serum LASSO,0.04,0.7189629458,False
+Clinical + serum LASSO,0.02828427125,0.7152886522,False
+Clinical + serum LASSO,0.02,0.7231871761,False
+Clinical + serum LASSO,0.01414213562,0.7288839681,False
+Clinical + serum LASSO,0.01,0.7327726377,False
+Clinical + serum LASSO,0.007071067812,0.7306637749,False
+Clinical + serum LASSO,0.005,0.7337630942,False
+Clinical + serum LASSO,0.003535533906,0.7359401582,True
+Clinical + serum LASSO,0.0025,0.7358431078,False

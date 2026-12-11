@@ -1,0 +1,9 @@
+feature,training_missing,test_missing
+age,1,0
+function,1,0
+progression,5,3
+male,0,0
+bulbar,3,3
+onset_years,3,3
+log2_nfl,1,2
+log2_pnfh,1,2

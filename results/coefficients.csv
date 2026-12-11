@@ -1,0 +1,18 @@
+model,feature,coefficient_per_sd
+Clinical reference,age,0.3646767409
+Clinical reference,function,-0.3039932119
+Clinical reference,progression,0.4362533001
+Clinical LASSO,age,0.3253494677
+Clinical LASSO,function,-0.3894432021
+Clinical LASSO,progression,0.3394873627
+Clinical LASSO,male,0.09158660797
+Clinical LASSO,bulbar,0.2293746221
+Clinical LASSO,onset_years,-0.2817678897
+Clinical + serum LASSO,age,0.3008973948
+Clinical + serum LASSO,function,-0.282623117
+Clinical + serum LASSO,progression,0.3185677678
+Clinical + serum LASSO,male,0.2346057972
+Clinical + serum LASSO,bulbar,0.09161931802
+Clinical + serum LASSO,onset_years,-0.1504179502
+Clinical + serum LASSO,log2_nfl,0.6485924042
+Clinical + serum LASSO,log2_pnfh,-0.1952638193

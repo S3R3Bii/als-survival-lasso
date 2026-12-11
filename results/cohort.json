@@ -1,0 +1,19 @@
+{
+  "archive_people": 260,
+  "archive_visits": 617,
+  "als_people": 229,
+  "other_diagnoses": 31,
+  "negative_time_events": 2,
+  "negative_time_censored": 0,
+  "zero_time_events": 1,
+  "zero_time_censored": 6,
+  "eligible": 220,
+  "eligible_events": 83,
+  "training_people": 146,
+  "training_events": 55,
+  "test_people": 74,
+  "test_events": 28,
+  "test_events_by_12": 10,
+  "test_censored_by_12": 19,
+  "test_observed_past_12": 45
+}
