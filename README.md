@@ -1,10 +1,12 @@
-# Can baseline blood tests improve risk ranking in ALS trials?
+# ALS Survival Analysis
 
-A trial designer may want to balance enrollment groups by how soon participants are likely to reach a serious endpoint. In this public ALS cohort, adding two serum markers improved the model’s ability to rank those times. Among **74 held-out participants**, concordance rose from **0.650 to 0.738** compared with the same LASSO method using clinical measures alone. The paired difference was **+0.088** (95% bootstrap interval **+0.011 to +0.169**). A single probability estimated from the training cohort still had the lowest prediction error at 12 months. The evidence supports testing the markers for **trial stratification in a second cohort**. Individual prognosis would require separate validation of the predicted probabilities. [Public data and codebook](https://doi.org/10.5061/dryad.ttdz08ktb) · [Results](results/concordance.csv)
+**Two blood markers improved risk ranking in 74 held-out participants.** LASSO Cox concordance increased from **0.650 to 0.738**. The paired gain was 0.088 (95% bootstrap interval 0.011–0.169).
 
-![Held-out model comparison. Adding serum raised concordance from 0.650 to 0.738. The training cohort average had the lowest 12-month prediction error.](figures/model-performance.png)
+![Clinical measures alone compared with the same model plus serum markers](figures/ranking.svg)
 
-[Download the performance figure as a vector PDF](figures/model-performance.pdf)
+**Trial design decision** — Validate the markers in an independent cohort before balancing enrollment groups by risk. The training cohort average still produced the lowest 12-month probability error.
+
+[Results](results/concordance.csv) · [Public data](https://doi.org/10.5061/dryad.ttdz08ktb) · [Reproduce](#reproduce-the-experiment) · [Model comparison](figures/model-performance.png)
 
 ## Who was followed, and for what?
 
